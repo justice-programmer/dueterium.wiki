@@ -1,7 +1,6 @@
 ![Form template component](https://github.com/user-attachments/assets/520a2618-00e9-4615-b36a-154107e93f28)
 
-This is the Form template
-
+This is the Form template. Its a template which uses the `Input` and `Button` component with a styled `div`. 
 **Form Templates are good for**
  * ⏩ Quickly setting up a form without having to create forms over and over again
  * 📋 Handling Form data quick and easy
