@@ -1,4 +1,4 @@
-<img width="1365" height="1365" alt="image" src="https://github.com/user-attachments/assets/520a2618-00e9-4615-b36a-154107e93f28" />
+![Form template component](https://github.com/user-attachments/assets/520a2618-00e9-4615-b36a-154107e93f28)
 
 This is the Form template
 
