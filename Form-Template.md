@@ -2,7 +2,7 @@
 
 This is the Form template
 
-**Form Templates are good for: **
+**Form Templates are good for**
  * ⏩ Quickly setting up a form without having to create forms over and over again
  * 📋 Handling Form data quick and easy
 
