@@ -1,0 +1,1 @@
+_The form template as of 1.0 only supports light mode and the `primary` and `elevated` variant. more features will come soon_
