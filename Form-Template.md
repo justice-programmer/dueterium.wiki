@@ -3,11 +3,11 @@
 This is the Form template
 
 **Form Templates are good for: **
- * ⏩ Quickly setting up a form without quick customization
+ * ⏩ Quickly setting up a form without having to create forms over and over again
  * 📋 Handling Form data quick and easy
 
 **However they have drawbacks such as**
- * Limited customizability: very limited to no customized features
+ * ❌ Limited customizability: very limited to no customized features
 
 Example usage can be found in the demo app but here is a quick snippet of a form:
 ```svelte
